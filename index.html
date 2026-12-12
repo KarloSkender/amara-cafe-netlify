@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AMARA Café | Specialty Coffee in Split, Croatia</title>
+  <meta name="description" content="AMARA Café is a specialty coffee house in the heart of Split, Croatia. Single-origin espresso, slow brews and Dalmatian pastries, roasted and served with care.">
+  <meta name="keywords" content="specialty coffee Split, café Split Croatia, espresso, brunch Split, Diocletian's Palace coffee">
+  <meta name="theme-color" content="#3b2a20">
+  <meta property="og:title" content="AMARA Café | Specialty Coffee in Split">
+  <meta property="og:description" content="Single-origin coffee and Dalmatian pastries, a few steps from the Riva.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "AMARA Café",
+    "description": "Specialty coffee house in Split, Croatia (fictional demonstration business).",
+    "address": { "@type": "PostalAddress", "streetAddress": "Demo ulica 12", "addressLocality": "Split", "postalCode": "21000", "addressCountry": "HR" },
+    "telephone": "+385 21 000 000",
+    "email": "hello@amara-cafe.example",
+    "servesCuisine": "Coffee, Pastries",
+    "priceRange": "€€",
+    "openingHours": ["Mo-Fr 07:30-20:00", "Sa 08:00-22:00", "Su 09:00-18:00"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="#top" aria-label="AMARA Café, back to top">Amara<span>café</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span></button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a class="nav-cta" href="#visit">Find us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" role="img" aria-label="A cup of freshly poured coffee on a wooden table"></div>
+      <div class="hero-inner">
+        <p class="hero-place">Split, Dalmatia</p>
+        <h1 id="hero-title">Coffee, slowly,<br>by the Adriatic.</h1>
+        <p class="hero-sub">Single-origin beans roasted in small batches and poured a few steps from the Riva.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">See the menu</a>
+          <a class="btn btn-ghost" href="#visit">Plan your visit</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div class="about-images reveal">
+          <img class="img-tall" src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80" alt="Warm, sunlit interior of the café with wooden tables" loading="lazy">
+          <img class="img-small" src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=80" alt="Freshly roasted coffee beans" loading="lazy">
+        </div>
+        <div class="about-text reveal">
+          <h2 id="about-title">A small café with a long view.</h2>
+          <p>AMARA opened in a restored stone house in Split's old quarter, with one idea: coffee deserves the same patience as the Mediterranean afternoon around it.</p>
+          <p>We buy directly from small farms in Ethiopia, Colombia and Guatemala, roast every week, and brew each cup to order. Alongside it, our kitchen bakes with Dalmatian olive oil, fig, almond and orange.</p>
+          <p>Stay for an hour or take a cup to the waterfront. Either way, we will not rush you.</p>
+          <dl class="facts">
+            <div><dt>Roasted</dt><dd>Weekly, in Split</dd></div>
+            <div><dt>Sourced</dt><dd>Direct from 6 farms</dd></div>
+            <div><dt>Baked</dt><dd>Every morning</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <h2 id="menu-title">The menu</h2>
+          <p>Prices in euros, example prices for demonstration.</p>
+        </header>
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button role="tab" id="tab-coffee" aria-selected="true" aria-controls="panel-coffee">Coffee</button>
+          <button role="tab" id="tab-slow" aria-selected="false" aria-controls="panel-slow" tabindex="-1">Slow brew &amp; tea</button>
+          <button role="tab" id="tab-bites" aria-selected="false" aria-controls="panel-bites" tabindex="-1">Pastries &amp; bites</button>
+        </div>
+
+        <div class="menu-panel" id="panel-coffee" role="tabpanel" aria-labelledby="tab-coffee">
+          <ul class="menu-list">
+            <li><span class="item"><strong>Espresso</strong><em>Our house blend, dark chocolate and hazelnut</em></span><span class="price">2.00</span></li>
+            <li><span class="item"><strong>Doppio</strong><em>Double shot, same blend</em></span><span class="price">2.80</span></li>
+            <li><span class="item"><strong>Flat white</strong><em>Double ristretto, silky microfoam</em></span><span class="price">3.40</span></li>
+            <li><span class="item"><strong>Cappuccino</strong><em>Espresso, steamed milk, a light cap of foam</em></span><span class="price">3.20</span></li>
+            <li><span class="item"><strong>Cortado</strong><em>Equal parts espresso and warm milk</em></span><span class="price">3.00</span></li>
+            <li><span class="item"><strong>Orange espresso tonic</strong><em>Cold, bright and bittersweet</em></span><span class="price">4.50</span></li>
+          </ul>
+        </div>
+        <div class="menu-panel" id="panel-slow" role="tabpanel" aria-labelledby="tab-slow" hidden>
+          <ul class="menu-list">
+            <li><span class="item"><strong>V60 pour-over</strong><em>Rotating single origin, ask for today's bean</em></span><span class="price">4.20</span></li>
+            <li><span class="item"><strong>Cold brew</strong><em>Steeped 18 hours, served over ice</em></span><span class="price">4.00</span></li>
+            <li><span class="item"><strong>Chemex for two</strong><em>Clean, bright, made to share</em></span><span class="price">8.50</span></li>
+            <li><span class="item"><strong>Mountain sage tea</strong><em>Dalmatian sage with a spoon of local honey</em></span><span class="price">3.00</span></li>
+            <li><span class="item"><strong>Hot chocolate</strong><em>Dark, thick and lightly spiced</em></span><span class="price">3.90</span></li>
+          </ul>
+        </div>
+        <div class="menu-panel" id="panel-bites" role="tabpanel" aria-labelledby="tab-bites" hidden>
+          <ul class="menu-list">
+            <li><span class="item"><strong>Butter croissant</strong><em>Baked each morning</em></span><span class="price">2.80</span></li>
+            <li><span class="item"><strong>Olive oil &amp; orange cake</strong><em>Moist, citrusy, not too sweet</em></span><span class="price">3.80</span></li>
+            <li><span class="item"><strong>Fig &amp; almond tart</strong><em>Seasonal fig, almond cream</em></span><span class="price">4.20</span></li>
+            <li><span class="item"><strong>Ricotta toast</strong><em>Sourdough, ricotta, honey, thyme</em></span><span class="price">6.50</span></li>
+            <li><span class="item"><strong>Prosciutto &amp; tomato panini</strong><em>Dalmatian prosciutto, basil, olive oil</em></span><span class="price">7.20</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <h2 id="gallery-title">Inside AMARA</h2>
+          <p>Light, stone, wood and a very good grinder.</p>
+        </header>
+        <div class="gallery-grid">
+          <figure class="g1"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=80" alt="Barista pouring coffee at the bar" loading="lazy"></figure>
+          <figure class="g2"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="Coffee served in a ceramic cup" loading="lazy"></figure>
+          <figure class="g3"><img src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?auto=format&fit=crop&w=800&q=80" alt="Quiet corner of the café with natural light" loading="lazy"></figure>
+          <figure class="g4"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=80" alt="Cappuccino with latte art on a table" loading="lazy"></figure>
+          <figure class="g5"><img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=800&q=80" alt="Roasted coffee beans in a scoop" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section visit" id="visit" aria-labelledby="visit-title">
+      <div class="wrap visit-grid">
+        <div class="reveal">
+          <h2 id="visit-title">Come by.</h2>
+          <h3>Opening hours</h3>
+          <table class="hours">
+            <caption class="sr">Opening hours</caption>
+            <tbody>
+              <tr><th scope="row">Monday to Friday</th><td>07:30 – 20:00</td></tr>
+              <tr><th scope="row">Saturday</th><td>08:00 – 22:00</td></tr>
+              <tr><th scope="row">Sunday</th><td>09:00 – 18:00</td></tr>
+            </tbody>
+          </table>
+          <p class="open-status" id="open-status" aria-live="polite"></p>
+        </div>
+        <div class="reveal">
+          <h3>Contact</h3>
+          <address>
+            AMARA Café<br>
+            Demo ulica 12<br>
+            21000 Split, Croatia<br><br>
+            <a href="tel:+38521000000">+385 21 000 000</a><br>
+            <a href="mailto:hello@amara-cafe.example">hello@amara-cafe.example</a>
+          </address>
+          <p class="note">All details on this page are fictional and for demonstration only.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="logo" href="#top">Amara<span>café</span></a>
+      <ul class="social" aria-label="Social media">
+        <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+        <li><a href="https://www.tripadvisor.com/" target="_blank" rel="noopener noreferrer">Tripadvisor</a></li>
+      </ul>
+      <p class="copy">&copy; <span id="year">2026</span> AMARA Café, Split. A fictional demonstration website.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
